@@ -1,0 +1,10 @@
+{
+  "gpu_device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "num_episodes": 1500,
+  "mining_latency_ms": 188.2,
+  "throughput_episodes_per_sec": 7970.3,
+  "failure_recall_at_300": 1.0,
+  "failure_cluster_nmi": 1.0,
+  "uniform_bc_ood_recovery_acc": 1.0,
+  "curriculum_bc_ood_recovery_acc": 1.0
+}
